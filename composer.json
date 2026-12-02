@@ -33,7 +33,7 @@
     "require": {
         "php": "^8.3",
         "dxw/iguana": "^1.4",
-        "dxw/iguana-theme": "^1.0",
-        "dxw/iguana-extras": "^1.0"
+        "dxw/iguana-theme": "^1.1",
+        "dxw/iguana-extras": "^1.1"
     }
 }
