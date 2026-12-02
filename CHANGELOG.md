@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.7.0] - 2026-12-02
+
 ### Added
 - Enable `core/file` block.
 
@@ -13,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Button blocks are styled as per the design system.
 - Bump `kahlan` to v`^6.1` to fix test suite errors.
 - Print the inline body class script with `wp_print_inline_script_tag()` so CSP nonces can be applied.
+- updated `iguana-theme` and `iguana-extras` to v1.1
 
 ## [v0.6.0] - 2026-04-07
 
